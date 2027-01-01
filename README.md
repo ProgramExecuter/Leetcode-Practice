@@ -458,4 +458,8 @@
 | [0207-course-schedule](https://github.com/ProgramExecuter/Leetcode-Practice/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/ProgramExecuter/Leetcode-Practice/tree/main/0210-course-schedule-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/ProgramExecuter/Leetcode-Practice/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/ProgramExecuter/Leetcode-Practice/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
