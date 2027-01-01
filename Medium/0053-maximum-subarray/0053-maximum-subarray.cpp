@@ -1,24 +1,20 @@
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
-        int maxSum = nums[0], currSum = nums[0];
-        bool skippedFirst = false;
+        int sum = 0, mxSum = INT_MIN;
 
         for(int num : nums) {
-            if(!skippedFirst) {
-                skippedFirst = true;
+            mxSum = max(num, mxSum);
+            
+            if(sum + num > 0)
+                sum += num;
+            else {
+                sum = 0;
                 continue;
             }
-
-            if(currSum <= 0  ||  currSum + num <= 0) {
-                maxSum = max(maxSum, currSum);
-                currSum = 0;
-            } 
-
-            currSum += num;
-            maxSum = max(maxSum, currSum);
+            mxSum = max(sum, mxSum);
         }
 
-        return maxSum;
+        return mxSum;
     }
 };
